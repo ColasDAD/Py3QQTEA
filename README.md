@@ -1,3 +1,5 @@
+
+
 # Py3QQTEA
 Tencent QQ TEA encrypt and decrypt in python 3.       腾讯QQ消息加解密算法的python 3实现。
 
@@ -7,4 +9,4 @@ Tencent QQ TEA encrypt and decrypt in python 3.       腾讯QQ消息加解密算
 
 CryptEncryptor.jar  ------  用公司提供的java打包出来的jar报，用于python3直接调用java实现测试有效性用
 
-QQTEA.py  ----------------  python3的实现代码
+QQTEA.py  ----------------  python3的实现代码（使用前需设置全局变量 secret_key，至少16字节）
